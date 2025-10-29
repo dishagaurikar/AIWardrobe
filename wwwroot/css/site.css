@@ -1,0 +1,13 @@
+body {
+    background: linear-gradient(135deg, #fff6f0 0%, #f7f1ff 100%);
+    font-family: 'Poppins', sans-serif;
+}
+.card-wardrobe {
+    border-radius: 16px;
+    box-shadow: 0 8px 30px rgba(20,20,40,0.06);
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+.card-wardrobe:hover { transform: translateY(-6px); box-shadow: 0 18px 40px rgba(20,20,40,0.09); }
+.img-thumb { height: 200px; object-fit: cover; border-radius: 12px; }
+.btn-upload { background: linear-gradient(90deg,#ff7a7a,#ffb199); color: white; }
+.badge-score { background: linear-gradient(90deg,#ffb199,#ff7a7a); color: white; padding:6px 10px; border-radius:12px; }

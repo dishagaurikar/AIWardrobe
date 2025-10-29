@@ -1,0 +1,40 @@
+@{
+    ViewData["Title"] = "AI Wardrobe - Smart Outfit Suggestion";
+}
+
+<div class="container mt-5">
+    <div class="card shadow-lg p-4 mx-auto" style="max-width:600px;">
+        <h3 class="text-center mb-4 text-primary fw-bold">👗 AI Wardrobe Suggestion</h3>
+
+        <form asp-action="Results" method="post">
+            <div class="mb-3">
+                <label class="form-label fw-semibold">Select Season</label>
+                <select name="season" class="form-select">
+                    <option value="">Any</option>
+                    <option value="summer">Summer</option>
+                    <option value="winter">Winter</option>
+                    <option value="rainy">Rainy</option>
+                </select>
+            </div>
+
+            <div class="mb-3">
+                <label class="form-label fw-semibold">Enter Occasion</label>
+                <input type="text" name="occasion" placeholder="e.g. Party, Wedding, Meeting" class="form-control" />
+            </div>
+
+            <div class="mb-3">
+                <label class="form-label fw-semibold">Preferred Dress Color</label>
+                <input type="text" name="color" placeholder="e.g. Red, Black, Blue" class="form-control" />
+            </div>
+
+            <div class="mb-3">
+                <label class="form-label fw-semibold">Formality Level (1 casual → 10 formal)</label>
+                <input type="range" name="formality" min="1" max="10" value="5" class="form-range" />
+            </div>
+
+            <button type="submit" class="btn btn-success w-100 py-2 fw-bold">
+                🎨 Suggest Outfits
+            </button>
+        </form>
+    </div>
+</div>

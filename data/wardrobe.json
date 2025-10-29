@@ -1,0 +1,17 @@
+[
+  {
+    "Id": "0eeea79c-b160-41eb-8f2d-fc6d0996a7d2",
+    "Name": "Blue shirt",
+    "Type": "Top",
+    "Tags": [
+      "blue",
+      "casual",
+      "summer"
+    ],
+    "ImagePath": "/uploads/5d5c35d6-80f8-4654-be0e-4aeb78d88885.jpg",
+    "Formality": 1,
+    "Colors": [
+      "blue"
+    ]
+  }
+]
